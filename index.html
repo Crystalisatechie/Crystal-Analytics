@@ -1,0 +1,301 @@
+<!DOCTYPE html>
+
+
+
+<html lang="en">
+
+
+
+<head>
+
+
+
+    <!-- Amplitude Tracking Code -->
+
+
+
+    <script src="https://cdn.amplitude.com/script/9e897c3f2ac91bde33549ae1ccc67558.js"></script>
+
+
+
+    <script>
+
+
+
+        window.amplitude.add(window.sessionReplay.plugin({ sampleRate: 1 }));
+
+
+
+        window.amplitude.init('9e897c3f2ac91bde33549ae1ccc67558', {
+
+
+
+            fetchRemoteConfig: true,
+
+
+
+            autocapture: {
+
+
+
+                attribution: {
+
+
+
+                    trackingMethod: ["userProperty", "eventProperty"]
+
+
+
+                },
+
+
+
+                fileDownloads: true,
+
+
+
+                formInteractions: true,
+
+
+
+                pageViews: true,
+
+
+
+                sessions: true,
+
+
+
+                elementInteractions: true,
+
+
+
+                networkTracking: true,
+
+
+
+                webVitals: true,
+
+
+
+                frustrationInteractions: {
+
+
+
+                    thrashedCursor: true,
+
+
+
+                    errorClicks: true,
+
+
+
+                    deadClicks: true,
+
+
+
+                    rageClicks: true
+
+
+
+                }
+
+
+
+            }
+
+
+
+        });
+
+
+
+    </script>
+
+
+
+    <meta charset="UTF-8">
+
+
+
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+
+
+    <title>Crystal Analytics</title>
+
+
+
+    <link rel="stylesheet" href="style.css">
+
+
+
+</head>
+
+
+
+<body>
+
+
+
+    <div class="container">
+
+
+
+        <h1>Welcome to Crystal Analytics</h1>
+
+
+
+        <p class="subtitle">
+
+
+
+            Transform your business data into actionable insights.
+
+
+
+            Track performance, understand customers, and make smarter decisions.
+
+
+
+        </p>
+
+
+
+        <div class="button-group">
+
+
+
+            <button id="signupBtn" class="signup-btn">
+
+
+
+                Sign Up
+
+
+
+            </button>
+
+
+
+            <button id="demoBtn" class="demo-btn">
+
+
+
+                Request Demo
+
+
+
+            </button>
+
+
+
+        </div>
+
+
+
+        <div class="features">
+
+
+
+            <div class="feature-card">
+
+
+
+                <h3>📊 Analytics Dashboard</h3>
+
+
+
+                <p>Monitor your business performance in real time.</p>
+
+
+
+            </div>
+
+
+
+            <div class="feature-card">
+
+
+
+                <h3>📈 Growth Insights</h3>
+
+
+
+                <p>Discover trends and opportunities for growth.</p>
+
+
+
+            </div>
+
+
+
+            <div class="feature-card">
+
+
+
+                <h3>🎯 Smarter Decisions</h3>
+
+
+
+                <p>Use data to make informed business decisions.</p>
+
+
+
+            </div>
+
+
+
+        </div>
+
+
+
+    </div>
+
+
+
+    <script>
+
+
+
+        document.getElementById("signupBtn").addEventListener("click", function () {
+
+
+
+            window.amplitude.track("sign_up_click");
+
+
+
+            alert("Sign Up button clicked!");
+
+
+
+        });
+
+
+
+        document.getElementById("demoBtn").addEventListener("click", function () {
+
+
+
+            window.amplitude.track("request_demo_click");
+
+
+
+            alert("Request Demo button clicked!");
+
+
+
+        });
+
+
+
+    </script>
+
+
+
+</body>
+
+
+
+</html>
